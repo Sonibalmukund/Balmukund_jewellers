@@ -1,0 +1,50 @@
+{
+  "name": "Balmukund Jewellers",
+  "short_name": "Balmukund",
+  "description": "Secure jewellery billing, payments and customer portal.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#fff9ed",
+  "theme_color": "#4a0614",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    {
+      "src": "/images/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Admin Login",
+      "short_name": "Admin",
+      "url": "/admin/login"
+    },
+    {
+      "name": "Customer Login",
+      "short_name": "Customer",
+      "url": "/customer/login"
+    },
+    {
+      "name": "Create Bill",
+      "short_name": "New Bill",
+      "url": "/admin/invoices/create"
+    },
+    {
+      "name": "Customer Orders",
+      "short_name": "Orders",
+      "url": "/admin/customer-orders"
+    }
+  ]
+}
